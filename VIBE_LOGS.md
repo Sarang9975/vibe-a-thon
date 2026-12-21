@@ -5,3 +5,4 @@ Chronological engineering log for the Vibe-a-Thon build sprint (**100% complete*
 ## Day 1 — Dec 21, 2026 (15% cumulative)
 
 - **[10:15:22 IST]** `chore: initialize Linzo Meet workspace, gitignore, and environment templates` — Day 1 — Workspace setup, `.gitignore` rules protecting `.env`/credentials, and environment variable templates.
+- **[14:42:10 IST]** `feat(server): scaffold Express server package config and MongoDB schemas` — Scaffolded Node/Express server dependencies and Mongoose schemas (`User`, `Meeting`, `CallLog`, `WaitlistEntry`).
