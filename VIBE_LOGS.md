@@ -7,3 +7,4 @@ Chronological engineering log for the Vibe-a-Thon build sprint (**100% complete*
 - **[10:15:22 IST]** `chore: initialize Linzo Meet workspace, gitignore, and environment templates` — Day 1 — Workspace setup, `.gitignore` rules protecting `.env`/credentials, and environment variable templates.
 - **[14:42:10 IST]** `feat(server): scaffold Express server package config and MongoDB schemas` — Scaffolded Node/Express server dependencies and Mongoose schemas (`User`, `Meeting`, `CallLog`, `WaitlistEntry`).
 - **[18:20:05 IST]** `feat(auth): implement Firebase Admin, JWT middleware, and auth/waitlist routes` — Implemented Firebase Admin SDK credential loader, JWT verification middleware, and `/api/auth` + `/api/waitlist` endpoints.
+- **[21:50:40 IST]** `docs: add project README overview and Day 1 vibe log` — Documented initial Linzo Meet architecture goals and recorded Day 1 vibe log.
