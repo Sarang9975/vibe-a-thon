@@ -1,0 +1,7 @@
+# Linzo Meet — Vibe Logs (Dec 21 – Dec 28, 2026)
+
+Chronological engineering log for the Vibe-a-Thon build sprint (**100% complete** across backend APIs, WebRTC signaling, AI translation/Twilio services, frontend rooms/hooks/3D sign avatar/ONNX inference, and the 5-stage Linzo Semantic Engine).
+
+## Day 1 — Dec 21, 2026 (15% cumulative)
+
+- **[10:15:22 IST]** `chore: initialize Linzo Meet workspace, gitignore, and environment templates` — Day 1 — Workspace setup, `.gitignore` rules protecting `.env`/credentials, and environment variable templates.
