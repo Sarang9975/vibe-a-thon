@@ -12,3 +12,4 @@ Chronological engineering log for the Vibe-a-Thon build sprint (**100% complete*
 ## Day 2 — Dec 22, 2026 (30% cumulative)
 
 - **[11:05:18 IST]** `feat(server): add meetings and neural translation API routes` — Day 2 — Built `/api/meetings` (summaries, Notion export, metadata) and `/api/translate` multilingual translation pipeline.
+- **[15:30:44 IST]** `feat(realtime): implement WebRTC Socket.IO signaling and socket authentication` — Added Socket.IO room signaling (`signaling.js`) and JWT socket handshake authentication.
