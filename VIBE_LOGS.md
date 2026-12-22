@@ -8,3 +8,7 @@ Chronological engineering log for the Vibe-a-Thon build sprint (**100% complete*
 - **[14:42:10 IST]** `feat(server): scaffold Express server package config and MongoDB schemas` — Scaffolded Node/Express server dependencies and Mongoose schemas (`User`, `Meeting`, `CallLog`, `WaitlistEntry`).
 - **[18:20:05 IST]** `feat(auth): implement Firebase Admin, JWT middleware, and auth/waitlist routes` — Implemented Firebase Admin SDK credential loader, JWT verification middleware, and `/api/auth` + `/api/waitlist` endpoints.
 - **[21:50:40 IST]** `docs: add project README overview and Day 1 vibe log` — Documented initial Linzo Meet architecture goals and recorded Day 1 vibe log.
+
+## Day 2 — Dec 22, 2026 (30% cumulative)
+
+- **[11:05:18 IST]** `feat(server): add meetings and neural translation API routes` — Day 2 — Built `/api/meetings` (summaries, Notion export, metadata) and `/api/translate` multilingual translation pipeline.
