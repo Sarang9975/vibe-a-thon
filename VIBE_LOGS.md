@@ -22,3 +22,7 @@ Chronological engineering log for the Vibe-a-Thon build sprint (**100% complete*
 - **[14:15:55 IST]** `feat(client): add Firebase auth config, API client, ErrorBoundary, and MainLayout` — Wired Firebase client SDK (via `import.meta.env`), Axios API client, protected route guard, and `MainLayout` sidebar shell.
 - **[17:48:20 IST]** `feat(ui): build LandingPage, Login, Profile, and ComingSoon views` — Implemented public `LandingPage`, `Login` authentication flow, `Profile` settings, and `ComingSoon` placeholder.
 - **[21:25:08 IST]** `feat(dashboard): implement Dashboard, DashboardCarousel, and brand visual assets` — Built `Dashboard` meeting launcher, `DashboardCarousel`, and bundled brand illustrations and logo assets.
+
+## Day 4 — Dec 24, 2026 (60% cumulative)
+
+- **[10:30:19 IST]** `feat(hooks): implement WebRTC, media controls, chat, and active speaker hooks` — Day 4 — Built core real-time hooks (`useWebRTC`, `useMediaControls`, `useChat`, `useActiveSpeaker`) for multi-peer video calls.
