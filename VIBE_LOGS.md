@@ -33,3 +33,4 @@ Chronological engineering log for the Vibe-a-Thon build sprint (**100% complete*
 ## Day 5 — Dec 25, 2026 (72% cumulative)
 
 - **[11:20:05 IST]** `feat(isl): add ISL ONNX, LSTM, WebSocket clients, and word suggestion utilities` — Day 5 — Implemented client-side ISL alphabet & LSTM ONNX inference helpers, WebSocket sign clients, and word auto-suggestions.
+- **[16:05:48 IST]** `feat(workers): add holistic and alphabet Web Workers for off-thread pose inference` — Offloaded MediaPipe Holistic landmark tracking and ONNX classification into `holistic.worker.js` and `alphabet.worker.js`.
