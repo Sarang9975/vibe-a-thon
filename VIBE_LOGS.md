@@ -29,3 +29,7 @@ Chronological engineering log for the Vibe-a-Thon build sprint (**100% complete*
 - **[14:55:42 IST]** `feat(hooks): add multilingual STT, translation, meeting summary, and emotion hooks` — Implemented AI & accessibility hooks for multilingual speech recognition, live translation, summaries, emotion detection, and sign sync.
 - **[18:40:11 IST]** `feat(room): build modular room UI components (VideoGallery, ControlBar, tiles, modals)` — Created modular meeting room components (`RoomHeader`, `VideoGallery`, `LocalVideoTile`, `RemoteVideoTile`, `ControlBar`, `ChatModal`, `TranscriptModal`, `ParticipantsModal`, `SignLanguagePanel`, `AvatarSidebarLayout`, `UserTypeModal`).
 - **[21:10:33 IST]** `feat(speech): add NativeSpeechRecognition, SpeechRecognition, TextInput, and CallWidget` — Added speech recognition adapters, text-to-sign input bar, and in-room `CallWidget` for Twilio voice calls.
+
+## Day 5 — Dec 25, 2026 (72% cumulative)
+
+- **[11:20:05 IST]** `feat(isl): add ISL ONNX, LSTM, WebSocket clients, and word suggestion utilities` — Day 5 — Implemented client-side ISL alphabet & LSTM ONNX inference helpers, WebSocket sign clients, and word auto-suggestions.
