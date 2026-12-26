@@ -35,3 +35,7 @@ Chronological engineering log for the Vibe-a-Thon build sprint (**100% complete*
 - **[11:20:05 IST]** `feat(isl): add ISL ONNX, LSTM, WebSocket clients, and word suggestion utilities` — Day 5 — Implemented client-side ISL alphabet & LSTM ONNX inference helpers, WebSocket sign clients, and word auto-suggestions.
 - **[16:05:48 IST]** `feat(workers): add holistic and alphabet Web Workers for off-thread pose inference` — Offloaded MediaPipe Holistic landmark tracking and ONNX classification into `holistic.worker.js` and `alphabet.worker.js`.
 - **[20:15:27 IST]** `feat(ml): bundle ONNX sign models, face-api weights, and MediaPipe runtime assets` — Bundled offline ISL/LSTM `.onnx` models, `face-api` expression weights, and MediaPipe Holistic WASM/TFLite runtime assets.
+
+## Day 6 — Dec 26, 2026 (84% cumulative)
+
+- **[10:50:14 IST]** `feat(avatar): add Three.js 3D avatar GLB models and pose/bone mapping utilities` — Day 6 — Added 3D humanoid GLB avatar rigs (`HumanoidRetargeted`, `xbot`, `ybot`) and skeleton bone mapping/default pose utilities.
