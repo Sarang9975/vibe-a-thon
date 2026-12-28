@@ -49,3 +49,7 @@ Chronological engineering log for the Vibe-a-Thon build sprint (**100% complete*
 - **[15:22:45 IST]** `feat(engine): implement Linzo Semantic Engine core (encoders, canonical events, equivalence)` — Implemented Stages 1–3 of the Linzo Semantic Engine: multi-modality feature encoders, canonical event parser, and equivalence collapse.
 - **[18:50:12 IST]** `feat(engine): add SharedSessionState, ParticipantAdapters, MasterTimelineSync, and engine routes` — Completed Stages 4–5 of the Semantic Engine (`SharedSessionState`, `ParticipantAdapters`, `MasterTimelineSync`) and `/api/engine/*` endpoints.
 - **[22:05:19 IST]** `test(engine): add automated Semantic Engine unit test suite` — Added Node test suite (`server/test/engine.test.js`) verifying all semantic orchestration stages and timeline synchronization.
+
+## Day 8 — Dec 28, 2026 (100% cumulative)
+
+- **[11:30:25 IST]** `feat(client): add useLinzoEngine hook and LinzoSemanticEngineInspector component` — Day 8 — Built `useLinzoEngine` client hook and live `LinzoSemanticEngineInspector` telemetry dashboard.
