@@ -53,3 +53,4 @@ Chronological engineering log for the Vibe-a-Thon build sprint (**100% complete*
 ## Day 8 — Dec 28, 2026 (100% cumulative)
 
 - **[11:30:25 IST]** `feat(client): add useLinzoEngine hook and LinzoSemanticEngineInspector component` — Day 8 — Built `useLinzoEngine` client hook and live `LinzoSemanticEngineInspector` telemetry dashboard.
+- **[15:45:10 IST]** `chore(deploy): wire App.jsx, server entry point, ESLint, and Vercel config` — Wired Express server routes/sockets (`server/src/index.js`), React router (`client/src/App.jsx`), ESLint, and Vercel config.
